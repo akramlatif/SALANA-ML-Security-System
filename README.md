@@ -72,6 +72,18 @@ Before running the project, ensure you have the following installed:
 2.  **Start Monitoring**: Click the "Start Recognition" button. The system will access your webcam and begin detecting faces.
 3.  **View Logs**: The home page displays a table of recent security logs, showing who was detected and at what time.
 
+## Running Project Screenshots
+
+The screenshots below were captured from the running application at `http://127.0.0.1:5000/`.
+
+### Full Page View
+
+![SALANA-ML Security System Full Page](static/screenshots/app-home-full.png)
+
+### Viewport (Desktop) View
+
+![SALANA-ML Security System Viewport](static/screenshots/app-home-viewport.png)
+
 ## Project Structure
 
 ```

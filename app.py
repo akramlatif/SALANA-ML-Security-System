@@ -27,8 +27,6 @@ def load_known_faces():
             known_names.append(name)
     return known_faces, known_names
 
-known_faces, known_names = load_known_faces()
-
 # Initialize SQLite database
 def init_db():
     conn = sqlite3.connect('security_logs.db')
@@ -49,6 +47,7 @@ def init_db():
     conn.close()
 
 init_db()
+known_faces, known_names = load_known_faces()
 
 @app.route('/')
 def index():
