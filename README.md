@@ -80,7 +80,7 @@ The screenshots below were captured from the running application at `http://127.
 
 ![SALANA-ML Security System Full Page](static/screenshots/app-home-full.png)
 
-### Viewport (Desktop) View
+### Funtional View
 
 ![SALANA-ML Security System Viewport](static/screenshots/app-home-viewport.png)
 
